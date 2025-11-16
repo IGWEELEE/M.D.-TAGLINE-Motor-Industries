@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.D. TAGLINE Motor Industries</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1>M.D. TAGLINE Motor Industries</h1>
+            <p>Your trusted automotive partner</p>
+        </div>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="container">
+            <h2>Welcome to M.D. TAGLINE Motor Industries</h2>
+            <p>We provide high quality vehicle maintenance, repairs, and servicing.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Vehicle Maintenance</li>
+                <li>Repairs</li>
+                <li>Spare Parts</li>
+                <li>Car Diagnostics</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>At M.D. TAGLINE Motor Industries, we pride ourselves on offering reliable services for all your automotive needs. With years of experience and a team of skilled mechanics, your car is in safe hands.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form action="process_form.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="service">Service Needed:</label>
+                <select id="service" name="service" required>
+                    <option value="maintenance">Maintenance</option>
+                    <option value="repairs">Repairs</option>
+                    <option value="diagnostics">Diagnostics</option>
+                    <option value="spares">Spare Parts</option>
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 M.D. TAGLINE Motor Industries. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/YourPageName" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/YourTwitterHandle" target="_blank" class="twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/YourInstagramHandle" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/263 780 294 293" target="_blank" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:melztibz@gmail.com" target="_blank" class="gmail"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
